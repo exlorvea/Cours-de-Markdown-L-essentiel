@@ -5,7 +5,6 @@ Un cours de Markdown en français, accessible aux débutants, avec des exemples 
 Parti pour quelques explications sur les bases, terminé avec une trentaine de pages et un thème sombre pour l’export PDF.
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
-![GitHub Release](https://img.shields.io/github/v/release/exlorvea/Cours-de-Markdown-L-essentiel)
 ![Langue](https://img.shields.io/badge/langue-français-blue)
 ![Licence](https://img.shields.io/badge/licence-CC_BY--SA_4.0-lightgrey)
 ![Format](https://img.shields.io/badge/formats-Markdown%20%2F%20PDF-orange)
